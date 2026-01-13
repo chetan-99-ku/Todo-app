@@ -1,38 +1,151 @@
-.App {
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6fb;
+}
+
+/* Main Card */
+.table {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+}
+
+/* Title */
+.table h1 {
   text-align: center;
+  color: #6a2c91;
+  margin-bottom: 25px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Add Button */
+.btn-add {
+  background: #6a2c91;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 15px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.btn-add:hover {
+  background: #53206f;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* Header */
+thead {
+  background: #6a2c91;
+}
+
+thead th {
+  color: white;
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* Rows */
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background: #f9f3fd;
+}
+
+/* Cells */
+td {
+  padding: 12px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Action Buttons */
+.btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  text-decoration: none;
+  margin-right: 6px;
+  display: inline-block;
+}
+
+/* View */
+.btn-info {
+  background: #20c4f4;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* Edit */
+.btn-primary {
+  background: #6a2c91;
+  color: white;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Delete */
+.btn-dangerous {
+  background: #e53935;
+  color: white;
+}
+
+.btn-info:hover {
+  background: #0fb3e0;
+}
+
+.btn-primary:hover {
+  background: #53206f;
+}
+
+.btn-dangerous:hover {
+  background: #c62828;
+}
+/* Form Layout */
+.form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  max-width: 500px;
+  margin: auto;
+}
+
+/* Labels */
+.form label {
+  font-weight: 600;
+  color: #6a2c91;
+}
+
+/* Inputs */
+.form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form input:focus {
+  border-color: #6a2c91;
+  outline: none;
+  box-shadow: 0 0 4px rgba(106, 44, 145, 0.4);
+}
+
+/* Buttons area */
+.form-buttons {
+  margin-top: 15px;
+}
+.errorMsg{
+  color:red
+
 }

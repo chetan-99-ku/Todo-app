@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "Id": 1,
+      "Name": "sonu",
+      "Place": "gunar",
+      "Phone": 34567,
+      "id": "4746"
+    },
+    {
+      "Id": 2,
+      "Name": "monu",
+      "Place": "suhelpur",
+      "Phone": 74095,
+      "id": "90a3"
+    },
+    {
+      "id": "b3dc",
+      "Id": "4",
+      "Name": "name",
+      "Place": "place",
+      "Phone": "43556"
+    }
+  ]
+}
